@@ -1,67 +1,46 @@
-
 # CCSE-102 Cloud Administration and Security Practical
 
-## Student Project
+## Introduction
+This repository contains my practical laboratory work for the ICDFA CCSE-102 Cloud Administration and Security course.
 
-This repository contains my practical work for the ICDFA CCSE-102 Cloud Administration and Security assignment.
+The practical exercises use the supplied local Linux-based simulator to demonstrate cloud administration and security concepts.
 
-The practical uses the ICDFA offline Azure-style simulator in a Kali Linux environment.
+## Student Practical Work
 
-## Project Objectives
+### Lab 01: Resource Governance
+**Status:** Completed
 
-- Cloud resource governance and administration
-- Role-Based Access Control (RBAC)
-- Virtual machine administration
-- Network security configuration
-- Storage security and data protection
-- Backup and recovery
-- Monitoring and security operations
-- Security assessment and remediation
+Tasks performed:
+- Initialized and inspected the local simulator.
+- Created the resource group `rg-icdfa-lab`.
+- Applied resource tags.
+- Assigned the Reader role to the analyst.
+- Tested role-based access control (RBAC).
+- Verified that unauthorized write access was denied.
+- Applied and removed a resource group lock.
+- Ran a simulated policy assessment.
 
-## Laboratory Activities
+### Lab 02: IAM, Virtual Machines and Network Security
+**Status:** Pending
 
-| Laboratory | Topic | Status |
-|---|---|---|
-| Lab 01 | Resource Governance, RBAC and Policy | Completed |
-| Lab 02 | Identity, VM and Network Security | Pending |
-| Lab 03 | Storage, Backup and Recovery | Pending |
-| Lab 04 | Monitoring and Security Operations | Pending |
+### Lab 03: Storage, Backup and Recovery
+**Status:** Pending
 
-## Lab 01 – Resource Governance, RBAC and Policy
+### Lab 04: Monitoring, Security and Audit Logs
+**Status:** Pending
 
-Activities performed:
+## Repository Structure
 
-1. Initialised the ICDFA simulator.
-2. Created the resource group `rg-icdfa-lab`.
-3. Applied owner and environment tags.
-4. Assigned the Reader role to the analyst account.
-5. Tested write permission restrictions.
-6. Verified denied virtual machine creation.
-7. Applied and removed a resource group lock.
-8. Performed a policy assessment.
+- `Lab-01-Resource-Governance/` – Commands and results for Lab 01.
+- `Lab-02-IAM-VM-Network/` – Lab 02 practical work.
+- `Lab-03-Storage-Backup-Recovery/` – Lab 03 practical work.
+- `Lab-04-Monitoring-Security/` – Lab 04 practical work.
+- `Report/` – Final practical report.
 
-### Lab 01 Files
+## Lab Environment
+- Operating System: Kali Linux
+- Platform: ICDFA local Linux-based simulator
+- Tool: Python 3
+- Main script: `azlocal.py`
 
-- [Commands](Lab-01-Resource-Governance/Commands.md)
-- [Results](Lab-01-Resource-Governance/Results.md)
-
-## Laboratory Environment
-
-| Component | Description |
-|---|---|
-| Operating System | Kali Linux |
-| Simulator | ICDFA Azure-style Simulator |
-| Language | Python 3 |
-| Script | azlocal.py |
-
-## Security Approach
-
-The practical applies the principle of least privilege, resource governance, access restrictions, resource protection and security verification.
-
-## Evidence and Documentation
-
-Technical commands, results, screenshots and the final assessment report will be maintained in this repository.
-
-## Conclusion
-
-This project demonstrates practical cloud administration and security skills through an authorised offline laboratory environment.
+**Note:** These exercises were performed in a local training simulator. They do not represent activities in a live Microsoft Azure subscription.
