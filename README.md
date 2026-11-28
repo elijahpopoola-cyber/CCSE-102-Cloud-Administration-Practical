@@ -20,8 +20,8 @@ Tasks performed:
 - Applied and removed a resource group lock.
 - Ran a simulated policy assessment.
 
-### Lab 02: IAM, Virtual Machines and Network Security
-**Status:** Pending
+### Lab 02: Compute, Network Rules and a Real Linux Service
+**Status:** Completed
 
 ### Lab 03: Storage, Backup and Recovery
 **Status:** Pending
