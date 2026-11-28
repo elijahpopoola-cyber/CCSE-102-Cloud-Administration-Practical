@@ -24,7 +24,7 @@ Tasks performed:
 **Status:** Completed
 
 ### Lab 03: Storage, Backup and Recovery
-**Status:** Pending
+**Status:** Completed
 
 ### Lab 04: Monitoring, Security and Audit Logs
 **Status:** Pending
