@@ -26,8 +26,9 @@ Tasks performed:
 ### Lab 03: Storage, Backup and Recovery
 **Status:** Completed
 
-### Lab 04: Monitoring, Security and Audit Logs
-**Status:** Completed
+### Lab 04: Monitoring, Audit Trail and Assurance Reporting
+
+Status: Completed
 
 ## Repository Structure
 
