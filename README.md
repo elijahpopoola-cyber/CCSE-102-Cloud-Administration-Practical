@@ -27,7 +27,7 @@ Tasks performed:
 **Status:** Completed
 
 ### Lab 04: Monitoring, Security and Audit Logs
-**Status:** Pending
+**Status:** Completed
 
 ## Repository Structure
 
