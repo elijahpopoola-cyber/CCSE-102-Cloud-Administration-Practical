@@ -35,8 +35,8 @@ Status: Completed
 - `Lab-01-Resource-Governance/` – Commands and results for Lab 01.
 - `Lab-02-IAM-VM-Network/` – Lab 02 practical work.
 - `Lab-03-Storage-Backup-Recovery/` – Lab 03 practical work.
-- `Lab-04-Monitoring-Security/` – Lab 04 practical work.
-- `Report/` – Final practical report.
+* `Lab-04-Monitoring-Audit-Assurance/` – Lab 04 practical work.
+* `CCSE-102_Labs_01-04_Final_Report.pdf` – Final practical report.
 
 ## Lab Environment
 - Operating System: Kali Linux
